@@ -1,5 +1,7 @@
 # Xu Yang’s website
 
+[Visit Xu Yang’s academic website](https://yangxucmt.github.io/)
+
 Run `quarto preview` in this directory for live reload and search. Run
 `quarto render` for a static build in `_site/`. Quarto 1.11.10 was used
 locally.

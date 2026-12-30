@@ -20,6 +20,7 @@ website:
     location: navbar
     type: overlay
   navbar:
+    title: Xu Yang’s homepage
     background: white
     right:
       - publications/index.qmd
