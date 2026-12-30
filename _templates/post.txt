@@ -1,0 +1,9 @@
+---
+title: "Article title"
+date: YYYY-MM-DD
+description: "Brief summary"
+categories: []
+body-classes: longform
+---
+
+Article text.

@@ -1,0 +1,26 @@
+name: Publish Quarto website
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  publish:
+    if: vars.PUBLISH_SITE == 'true'
+    runs-on: ubuntu-latest
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: '1.11.10'
+      - run: quarto render
+      - run: python3 _analytics/enable.py
+        env:
+          VIEW_ENDPOINT: ${{ vars.VIEW_ENDPOINT }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - uses: actions/deploy-pages@v4

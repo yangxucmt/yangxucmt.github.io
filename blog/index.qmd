@@ -1,0 +1,14 @@
+---
+title: Blog
+listing:
+  contents: "posts/*/index.qmd"
+  type: default
+  fields: [date, title, description, categories]
+  sort: "date desc"
+  date-format: "MMM D, YYYY"
+  feed: true
+  sort-ui: false
+  filter-ui: false
+---
+
+[No articles published yet.]{.empty-list}

@@ -1,0 +1,8 @@
+---
+title: "Project name"
+description: "Language and purpose"
+---
+
+[Repository](https://example.invalid) · [Documentation](https://example.invalid) · [Implementation](implementation.qmd)
+
+## Related publications

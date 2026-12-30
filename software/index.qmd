@@ -1,0 +1,12 @@
+---
+title: Software
+listing:
+  contents: "projects/*/index.qmd"
+  type: default
+  fields: [title, description]
+  sort: "title asc"
+  sort-ui: false
+  filter-ui: false
+---
+
+[No public projects listed yet.]{.empty-list}

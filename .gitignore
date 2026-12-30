@@ -1,0 +1,24 @@
+.quarto/
+_site/
+.DS_Store
+.tools/
+
+/.quarto/
+**/*.quarto_ipynb
+
+# Local notebook, including its rendered files
+/_private/
+
+# Quarto PDF wrappers
+/notes/**/pdf-note-*-????????????????.qmd
+
+# Local planning, prototype, editor files and credentials
+/GOAL.md
+/_preview.html
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+.vscode/
+.idea/

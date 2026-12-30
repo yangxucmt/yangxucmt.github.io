@@ -1,0 +1,5 @@
+---
+title: Physics
+---
+
+Choose a note from the sidebar.

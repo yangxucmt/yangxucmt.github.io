@@ -1,0 +1,10 @@
+---
+title: Notes
+---
+
+Browse technical notes by subject.
+
+- [Mathematics](mathematics/index.qmd)
+- [Physics](physics/index.qmd)
+- [Numerical Algorithms](algorithms/index.qmd)
+- [Scientific Computing](computing/index.qmd)

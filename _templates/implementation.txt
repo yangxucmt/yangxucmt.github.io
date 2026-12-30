@@ -1,0 +1,20 @@
+---
+title: "Implementation notes"
+toc: true
+---
+
+[Project overview](index.qmd)
+
+## Motivation
+
+## Algorithm
+
+## Data structures
+
+## Implementation
+
+## Complexity and memory
+
+## Validation and benchmarks
+
+## Limitations

@@ -1,0 +1,19 @@
+---
+title: "Note title"
+---
+
+## Motivation
+
+## Derivation
+
+$$
+a^2+b^2=c^2
+$$ {#eq-example}
+
+See @eq-example.
+
+## Examples
+
+```julia
+hypot(3, 4)
+```

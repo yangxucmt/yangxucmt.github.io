@@ -1,0 +1,40 @@
+project:
+  type: website
+  pre-render: python3 scripts/pdf_notes.py
+  render:
+    - "**/*.qmd"
+    - "!_private/**"
+    - "!.tools/**"
+  resources:
+    - assets/
+
+website:
+  title: Xu Yang
+  site-url: https://yangxucmt.github.io/
+  sidebar:
+    - title: Notes
+      style: docked
+      contents:
+        - auto: "notes/"
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    background: white
+    right:
+      - publications/index.qmd
+      - software/index.qmd
+      - notes/index.qmd
+      - blog/index.qmd
+      - text: CV
+        href: assets/CV.pdf
+
+format:
+  html:
+    theme: [default, styles/theme.scss]
+    css: styles/profile.css
+    toc: false
+    anchor-sections: false
+    page-layout: article
+    grid:
+      body-width: 750px
