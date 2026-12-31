@@ -21,17 +21,15 @@ Replace `assets/CV.pdf` to update the public CV.
 Copy templates from `_templates/` into the paths below. Replace sample
 values and remove unused links. Only include material approved for release.
 
-- Publications — append a brace-delimited entry to
-  `publications/publications.bib`. Use four-digit years, authors separated
-  by `and`, and lowercase optional fields as in `publication.bib`.
-  Use bare DOI and arXiv identifiers, absolute HTTPS PDF and software
-  links, and omit unused fields. For preprints use @misc without journal.
-  The Lua filter groups entries by year, with citation keys breaking ties.
+- Publications — edit `publications/index.qmd` directly. Copy a paper's
+  heading, authors, citation and contribution. Keep the PDF link last.
+  Replace `assets/publication.pdf` when the complete list changes.
 - Software — copy project.txt and implementation.txt to
   `software/projects/slug/index.qmd` and `implementation.qmd` respectively.
   Include the language in the description. Link relevant notes and papers.
 - Notes — copy note.txt to `notes/physics/slug.qmd` or another subject.
-  Cite papers with [@key]. Replace the subject index placeholder with
+  For citations, set `bibliography` in the individual note and use `[@key]`.
+  Replace the subject index placeholder with
   an introduction. Subfolders become sidebar sections automatically.
 - Blog — copy post.txt to `blog/posts/slug/index.qmd`. Use an ISO date.
   Keep images beside the article. The feed is `blog/index.xml`.

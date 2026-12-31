@@ -1,7 +1,25 @@
 ---
-title: Publications
-bibliography: publications.bib
-nocite: '@*'
-citeproc: false
-filters: [listing.lua]
+title: Selected publications
+body-classes: publications
+from: markdown+hard_line_breaks
 ---
+
+## Correlated quantum shift vector of particle-hole excitations
+
+**Xu Yang**, A. Srivastava, and J. Song
+Nature Communications 17, 6465 (2026).
+*Contribution:* Developed a many-body theory of shift vectors for correlated particle-hole excitations, explaining the strain-activated photocurrent observed in MoS₂ in experiment.
+
+## Detection of anyon braiding through pump-probe spectroscopy
+
+**Xu Yang**, R. Buechele, and N. Trivedi
+Proceedings of the National Academy of Sciences 122(46), e2511917122 (2025).
+*Contribution:* Developed anyon-hopping models and implemented simulations combining iDMRG and TDVP to investigate anyon braiding signatures in pump-probe spectroscopy.
+
+## Nonlinear thermoelectric effects driven by electron quantum geometry
+
+**Xu Yang** and B. Skinner
+PRX Energy 5, 033013 (2026).
+*Contribution:* Developed a general theory of nonlinear thermoelectric responses driven by electron quantum geometry, with predictions supported by subsequent experiment.
+
+[View the complete publication list (PDF)](../assets/publication.pdf){.full-list}

@@ -23,7 +23,8 @@ website:
     title: Xu Yang’s homepage
     background: white
     right:
-      - publications/index.qmd
+      - text: Publications
+        href: publications/index.qmd
       - software/index.qmd
       - notes/index.qmd
       - blog/index.qmd

@@ -42,10 +42,8 @@ main.content:has(.profile) { margin: 0; padding: 0; }
 .profile a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .profile h1 { margin: -6px 0 7px; font: 52px/1.15 var(--serif); letter-spacing: -.035em; }
 .discipline { color: var(--blue); font-size: 20px; }
-.pending { color: #666; font-size: 16px; }
-.pending::before { content: "["; }
-.pending::after { content: "]"; }
-.bio p:has(.pending) + p { margin-top: 23px; }
+.affiliation, .background-entry { color: #666; font-size: 16px; }
+.bio p:has(.affiliation) + p { margin-top: 23px; }
 .profile h2 { font: 26px/1.25 var(--serif); margin: 28px 0 9px; padding: 0; border: none; }
 .profile ul { padding-left: 21px; }
 .profile li { padding-left: 4px; }
@@ -70,13 +68,21 @@ main.content:has(.profile) { margin: 0; padding: 0; }
   .profile { padding-block: 30px 16px; line-height: 1.48; }
   .profile h1 { font-size: 45px; }
   .profile h2 { margin: 18px 0 6px; font-size: 24px; }
-  .bio p:has(.pending) + p { margin-top: 15px; }
+  .bio p:has(.affiliation) + p { margin-top: 15px; }
 }
 
 .navbar > .navbar-container { max-width: 980px; width: calc(100% - 48px); }
 main:has(.profile) > header:empty, main:has(.quarto-post) .empty-list { display: none; }
-.paper { margin-bottom: 2rem; }
-.paper p { margin-bottom: .35rem; }
-.paper a { margin-right: .5rem; }
-.paper summary { cursor: pointer; color: var(--blue); }
 .longform main { font: 18px/1.7 var(--serif); }
+
+.publications main h2 {
+  margin: 1.7rem 0 .3rem;
+  padding: 0;
+  border: 0;
+  font-family: inherit;
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.publications main p { line-height: 1.5; }
+.full-list { margin-top: 2rem; display: block; border-top: 1px solid #e4e7ea; padding-top: 1.2rem; }
